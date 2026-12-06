@@ -50,4 +50,11 @@ export const AFFILIATES: Record<string, CheckoutLinks> = {
   "yt": { monthly: "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?offer=wrtzxwu&utm_source=youtube&utm_medium=diagnostico&utm_campaign=yt-organico&utm_content=yt", lifetime: "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?offer=qlfvx7s&utm_source=youtube&utm_medium=diagnostico&utm_campaign=yt-organico&utm_content=yt" },
   // Grupo gratuito do WhatsApp (leads que chegaram ao pitch e nao compraram), nov/2026
   comunidade: { monthly: "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?offer=wrtzxwu&utm_source=whatsapp&utm_medium=grupo&utm_campaign=comunidade-nov26&utm_content=comunidade", lifetime: "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?offer=qlfvx7s&utm_source=whatsapp&utm_medium=grupo&utm_campaign=comunidade-nov26&utm_content=comunidade" },
+  // shoppfy.site/oficial (06/12/2026).
+  oficial: {
+    monthly:
+      "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?code=083db90&offer=wrtzxwu",
+    lifetime:
+      "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?code=083db90&offer=qlfvx7s",
+  },
 };
