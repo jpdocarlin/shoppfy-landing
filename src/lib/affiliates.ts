@@ -57,4 +57,11 @@ export const AFFILIATES: Record<string, CheckoutLinks> = {
     lifetime:
       "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?code=083db90&offer=qlfvx7s",
   },
+  // shoppfy.site/pro (06/12/2026): afiliado cf6k1xd, produto "Shoppfy Oficial" na Applyfy.
+  pro: {
+    monthly:
+      "https://checkout.applyfy.com.br/checkout/cmv9bukcl12g201ooy9jf1qjd?code=cf6k1xd&offer=IU08K6O",
+    lifetime:
+      "https://checkout.applyfy.com.br/checkout/cmv9bukcl12g201ooy9jf1qjd?code=cf6k1xd&offer=GI2QC0F",
+  },
 };
