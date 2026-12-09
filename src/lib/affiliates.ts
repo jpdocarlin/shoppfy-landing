@@ -64,4 +64,11 @@ export const AFFILIATES: Record<string, CheckoutLinks> = {
     lifetime:
       "https://checkout.applyfy.com.br/checkout/cmv9bukcl12g201ooy9jf1qjd?code=cf6k1xd&offer=GI2QC0F",
   },
+  // shoppfy.site/vip (09/12/2026): afiliado izc91w0.
+  vip: {
+    monthly:
+      "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?code=izc91w0&offer=wrtzxwu",
+    lifetime:
+      "https://checkout.applyfy.com.br/checkout/cmrujoz4g08o101oruu9qhwnu?code=izc91w0&offer=qlfvx7s",
+  },
 };
